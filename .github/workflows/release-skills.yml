@@ -1,0 +1,41 @@
+name: Release skills
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-skills
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: skills
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build one ZIP per skill
+        run: python3 .github/scripts/build_zips.py
+
+      - name: Create the release if it does not exist
+        run: |
+          gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" \
+            --title "Skill downloads" \
+            --notes "One ZIP per skill, always built from the latest version. Please ignore the source code archives below."
+
+      - name: Upload the ZIPs
+        run: gh release upload "$TAG" dist/*.zip --clobber
+
+      - name: Delete ZIPs of removed skills
+        run: |
+          gh release view "$TAG" --json assets --jq '.assets[].name' | while read -r asset; do
+            if [ ! -f "dist/$asset" ]; then
+              gh release delete-asset "$TAG" "$asset" --yes
+            fi
+          done
