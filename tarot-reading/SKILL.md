@@ -34,8 +34,9 @@ ask with the interactive choice tool of the current app, so that they can tap th
 answer. This applies to EVERY choice in this skill, from the first question to the
 follow-ups after the reading.
 
-- Tool: AskUserQuestion in Claude Code, ask_user_input (or a similarly named tool) in
-  the Claude apps. If it is listed as a deferred tool, load it first.
+- Tool: whatever the current app offers for asking the user a question with selectable
+  options. The name differs, e.g. AskUserQuestion in Claude Code or ask_user_input in
+  the Claude apps. If the tool has to be loaded first, load it.
 - Never ask the user to type a number or a letter while such a tool is available.
 - The tools usually allow 2 to 4 options per question. With more options, split them
   into two questions one after the other, the last option of the first one being
