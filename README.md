@@ -16,8 +16,12 @@ The ZIP files are built automatically and always contain the latest version.
 
 ## Installation
 
-**Claude and ChatGPT (app or website):** Open the skills section and upload the ZIP file as
-it is. You do not need to unpack it. Whether skills are available can depend on your plan.
+**Claude (app or website):** Open Plugins, then Skills, and upload the ZIP file as it is.
+
+**ChatGPT (app or website):** Open the skills section and upload the ZIP file as it is.
+
+In both cases you do not need to unpack the file. Whether skills are available can depend on
+your plan.
 
 **Coding tools:** Unpack the ZIP file into the skills folder in your home directory:
 
