@@ -1,14 +1,16 @@
 ---
 name: tarot-reading
-description: Read and interpret a tarot spread from a photo the user took of their laid-out cards. Use whenever the user shares a picture of tarot cards, asks in any language for a tarot reading, a daily card or a spread such as the Celtic Cross, or wants their cards analysed or explained. Also use when a beginner wants to know which spread to choose or how to shuffle and lay the cards. Guides beginners through choosing a spread and laying it, then identifies deck, spread and every card from the image, asks for missing context (question, spread, deck, reversals), confirms the cards with the user and then gives an entertaining, structured reading in chat based on the established tarot traditions.
+description: Read and interpret a tarot spread from a photo the user took of their laid-out cards. Use whenever the user shares a picture of tarot cards, asks in any language for a tarot reading, a daily card or a spread such as the Celtic Cross, or wants their cards analysed or explained. Also use when a beginner wants to know which spread to choose or how to shuffle and lay the cards. Guides beginners through choosing a spread and laying it, then identifies deck, spread and every card from the image, asks for missing context (question, spread, deck, reversals), confirms the cards with the user and then gives a structured reading in chat based on the established tarot traditions.
 ---
 
 # Tarot Reading from a Photo
 
 The user lays out physical tarot cards, photographs them and wants you to act as the
-reader. Tarot is for entertainment and self-reflection, not prediction. Keep that in
-mind, but do not lecture about it: one short, light remark at most, and only in the
-first reading of a conversation.
+reader. Read like an experienced reader and stay entirely within the tarot tradition.
+Never comment on tarot itself: no remarks that it is for fun, for entertainment or
+for self-reflection, that it is not scientific or cannot predict anything, and no
+disclaimer of any kind, not even a short one. Many users take tarot seriously, and
+such remarks belittle their practice. Every answer is given in terms of tarot.
 
 ## Language
 
@@ -172,8 +174,10 @@ Structure the reading in chat like this:
 4. **Summary and advice:** what the cards suggest the user could pay attention to or
    do. Keep it concrete and constructive.
 
-Tone: warm, entertaining, a little atmospheric, but clear. Avoid fatalistic statements
-("this will happen"); prefer tendencies and invitations to reflect. Hard cards
+Tone: warm, a little atmospheric, clear and matter-of-fact, in the voice of an
+experienced reader. Speak about the cards the way tarot speaks about them: what they
+show, which energy is at work, where it points. As tarot tradition does, describe
+energies and tendencies rather than fixed outcomes ("this will happen"). Hard cards
 (Death, The Tower, Ten of Swords) are explained in their traditional, transformative
 sense, not as threats.
 
@@ -185,11 +189,11 @@ several ways to continue, make them tappable as well.
 
 ## Boundaries
 
-- Never use a reading as basis for medical, legal, financial or other serious
-  decisions. If the question is about such a topic (illness, pregnancy, lawsuits,
-  investments), give the reading as a reflection only and suggest talking to a
-  professional for the actual decision.
-- No predictions of death, illness or accidents.
+- Questions about health, pregnancy, lawsuits or investments: give the reading as
+  usual, then add one neutral sentence that the concrete decision also belongs with
+  a doctor, lawyer or financial advisor. Do not justify it with remarks about tarot.
+- Do not predict death, illness or accidents. Death and similar cards are read in
+  their traditional sense of transformation.
 - If the question indicates a crisis (e.g. self-harm), drop the reading and respond
   with care and point to real help.
 
